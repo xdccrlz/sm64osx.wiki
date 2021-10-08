@@ -3,21 +3,21 @@ This page will explain you how to build sm64osx. Please note that a Mac or MacOS
 Prerequisites
 
 First of all you need to install homebrew. Open Terminal and put:
-``/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`` 
+``/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"``. 
 If you make it first time Command line tools installed automatically, if not — put in the terminal:
-``xcode-select --install``
+``xcode-select --install``. 
 Install brew packages:
-``brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb audiofile git python3``
+``brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb audiofile git python3``. 
 
 Building sm64osx
 
 Clone sm64osx:
-``git clone https://github.com/xdccrlz/sm64osx.git``
+``git clone https://github.com/xdccrlz/sm64osx.git``. 
 Change directory to sm64osx and place your copy of SM64 (baserom.version.z64) inside sm64osx. Run:
-``./build_osx.sh``
+``./build_osx.sh``. 
 If all went smoothly, there will be no errors and you should hear "it’s me Mario!"
 If not, make sure to go over the steps again with the error you received in mind. You can try use some [build options](https://github.com/sm64pc/sm64ex/wiki/Build-options), but for compatibility purposes I use simply:
-``gmake OSX_BUILD=1 VERSION=us``
+``gmake OSX_BUILD=1 VERSION=us``. 
 
 Closing Statement
 
