@@ -14,9 +14,9 @@ Building sm64osx
 Clone sm64osx:
 ``git clone https://github.com/xdccrlz/sm64osx.git``. 
 Change directory to sm64osx and place your copy of SM64 (baserom.version.z64) inside sm64osx. Run:
-``./build_osx.sh``. 
+``./osxsetup.sh``. 
 If all went smoothly, there will be no errors and you should hear "it’s me Mario!"
-If not, make sure to go over the steps again with the error you received in mind. You can try use some [build options](https://github.com/sm64pc/sm64ex/wiki/Build-options), but for compatibility purposes I use simply:
+If not, make sure to go over the steps again with the error you received in mind. To compile used some [build options](https://github.com/sm64pc/sm64ex/wiki/Build-options), but for compatibility purposes must be used simply:
 ``gmake OSX_BUILD=1 VERSION=us``. 
 
 Closing Statement
